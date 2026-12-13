@@ -6,6 +6,10 @@ buildscript {
         mavenCentral()
         
     }
+    dependencies {
+        // Cette ligne est indispensable pour fournir 'com.android.application'
+        classpath 'com.android.tools.build:gradle:3.5.3'
+    }
 }
 
 allprojects {
