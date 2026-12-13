@@ -9,7 +9,6 @@ buildscript {
     dependencies {
         // Cette ligne est indispensable pour fournir 'com.android.application'
         classpath 'com.android.tools.build:gradle:3.5.3'
-        implementation 'com.android.volley:volley:1.2.1'
     }
 }
 
